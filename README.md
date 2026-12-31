@@ -1,4 +1,4 @@
-# skelecode
+# skeleton driven development
 
 Add limits to what your agent can do and require yourself in the process so you can understand your code again. 
 
@@ -11,7 +11,7 @@ The agent implements the rest.
 Add to your CLAUDE.md or AGENTS.md:
 
 ```
-## 'skelecode' mode
+## 'skeleton coding' mode
 
 When in skelecode mode (default on):
 
