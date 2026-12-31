@@ -2,7 +2,7 @@
 
 You don't understand your code anymore, it's probably full of bloat and development feels like dice rolling.
 
-Add limits to your agent (simple block in CLAUDE.md or AGENTS.md) to require yourself in the process again and understand what's happening. You create files, classes, method signatures. Agent implements.
+Add limits to your agent (add to CLAUDE.md or AGENTS.md) to require yourself in the process again and understand what's happening. You create files, classes, method signatures. Agent implements.
 
 To add:
 
