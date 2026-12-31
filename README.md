@@ -2,11 +2,11 @@
 
 Add limits to what your agent can do and require yourself in the process so you can understand your code again. 
 
-A simple application of programming by wishful thinking (Abelson & Sussman, 1985) in the age of AI. The human defines the abstractions they wish existed; the agent implements them.
+A simple application of programming by wishful thinking (Abelson & Sussman, 1985), or outside-in development (Freeman & Pryce, 2009), in the age of AI. The human defines the abstractions they wish existed; the agent implements them.
 
 Only you can create files, classes, method signatures. 
 
-The agent implements the boring part.
+The agent implements the rest.
 
 Add to your CLAUDE.md or AGENTS.md:
 
