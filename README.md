@@ -27,7 +27,8 @@ You may freely:
 - Add or change private helpers, visible only inside their own type or file
 - Add imports and dependencies
 - Change modifiers a body needs, if callers are unaffected
-- If the shape doesn't fit the task, stop. Don't work around it. Say what is blocking you, propose the exact signature, and wait for the human to type it. These rules also apply to changes made through shell commands.
+
+If the shape doesn't fit the task, stop. Don't work around it. Say what is blocking you, propose the exact signature, and wait for the human to type it. These rules also apply to changes made through shell commands.
 
 Before finishing, check your git diff against these rules and report any breach.
 ```
